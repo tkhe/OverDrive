@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](docs/zh/get_started.md#环境要求) [![PyTorch](https://img.shields.io/badge/PyTorch-2.6%2B-orange)](docs/zh/get_started.md#环境要求) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-[安装](#安装) | [快速开始](#快速开始) | [模型库](#模型库) | [常见问题](#常见问题) | [问题反馈](https://github.com/tkhe/OverDrive/issues)
+[安装](#安装) | [快速开始](#快速开始) | [模型库](#模型库) | [最新动态](#最新动态) | [常见问题](#常见问题) | [问题反馈](https://github.com/tkhe/OverDrive/issues)
 
 [English](README.md) | 简体中文
 
@@ -24,6 +24,10 @@ OverDrive 是基于 PyTorch 的开源计算机视觉工具箱，支持目标检�
 - [Python 推理接口](docs/zh/get_started.md#python-推理接口)可直接获取单张图像的预测结果。[可视化 Demo](docs/zh/get_started.md#图片视频与摄像头推理) 可在图片、视频和摄像头画面上绘制框、掩码和关键点。
 
 </details>
+
+## 最新动态
+
+- **[v1.0.0](docs/zh/changelog.md#v100)** 首次发布，提供 21 种模型架构的实验配置，支持分布式训练和单教师知识蒸馏。
 
 ## 安装
 
