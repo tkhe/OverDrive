@@ -4,7 +4,23 @@
 
 **Contents**
 
+- [v1.1.0](#v110)
 - [v1.0.0](#v100)
+
+## v1.1.0
+
+### Standalone Projects
+
++ [DN-DETR](../../projects/DN-DETR)
++ [DINO](../../projects/DINO)
++ [ViTDet](../../projects/ViTDet)
++ [CenterNet](../../projects/CenterNet)
++ [RTMDet](../../projects/RTMDet)
+
+### Model Components
+
+- The [PVTv2](../../overdrive/modeling/backbone/pvt_v2.py) and [MobileViT](../../overdrive/modeling/backbone/mobilevit.py) backbones support feature extraction and optional classification heads.
+- The [GhostPAN](../../overdrive/modeling/neck/ghost_pan.py) neck fuses features across scales using top-down and bottom-up paths.
 
 ## v1.0.0
 

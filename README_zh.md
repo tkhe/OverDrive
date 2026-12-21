@@ -14,6 +14,8 @@
 
 OverDrive 是基于 PyTorch 的开源计算机视觉工具箱，支持目标检测、实例分割、关键点检测、语义分割、全景分割和图像分类。六类任务共用训练与评估入口和 Python 推理接口。你可以从现有实验出发，用 LazyConfig 替换模型组件、调整数据增强或组合蒸馏损失。
 
+你也可以将 OverDrive 作为基础库开发独立项目。[projects/](projects) 下的示例项目可按需单独安装，各自提供模型、实验配置和训练脚本。
+
 <details open>
 <summary>主要特性</summary>
 
@@ -27,7 +29,16 @@ OverDrive 是基于 PyTorch 的开源计算机视觉工具箱，支持目标检�
 
 ## 最新动态
 
+- **[v1.1.0](docs/zh/changelog.md#v110)** 新增 DN-DETR、DINO、ViTDet、CenterNet 和 RTMDet 五个独立项目，以及 PVTv2 和 MobileViT 骨干网络、GhostPAN 特征融合网络。
+
+<details>
+<summary>历史版本</summary>
+
 - **[v1.0.0](docs/zh/changelog.md#v100)** 首次发布，提供 21 种模型架构的实验配置，支持分布式训练和单教师知识蒸馏。
+
+</details>
+
+详细内容见[完整更新日志](docs/zh/changelog.md)。
 
 ## 安装
 
