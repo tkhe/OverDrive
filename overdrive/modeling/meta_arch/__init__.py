@@ -13,6 +13,7 @@ from .detr import *
 from .faster_rcnn import *
 from .fcos import *
 from .gfl import *
+from .image_classifier import *
 from .keypoint_rcnn import *
 from .mask_rcnn import *
 from .one_stage_detector import *
