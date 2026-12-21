@@ -104,6 +104,7 @@ Browse [configs/](configs) for built-in experiments and [configs/common](configs
           <li><a href="projects/DN-DETR">DN-DETR</a></li>
           <li><a href="projects/DINO">DINO</a></li>
           <li><a href="projects/ViTDet">ViTDet</a></li>
+          <li><a href="projects/CenterNet">CenterNet</a></li>
         </ul>
       </td>
       <td valign="top">
@@ -116,6 +117,7 @@ Browse [configs/](configs) for built-in experiments and [configs/common](configs
       <td valign="top">
         <ul>
           <li><a href="configs/COCO-Keypoint/keypoint_rcnn">Keypoint R-CNN</a></li>
+          <li><a href="projects/CenterNet">CenterNet</a></li>
         </ul>
       </td>
       <td valign="top">
