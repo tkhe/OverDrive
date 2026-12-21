@@ -105,6 +105,7 @@ Browse [configs/](configs) for built-in experiments and [configs/common](configs
           <li><a href="projects/DINO">DINO</a></li>
           <li><a href="projects/ViTDet">ViTDet</a></li>
           <li><a href="projects/CenterNet">CenterNet</a></li>
+          <li><a href="projects/RTMDet">RTMDet</a></li>
         </ul>
       </td>
       <td valign="top">
