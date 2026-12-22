@@ -4,6 +4,17 @@ English | [简体中文](README_zh.md)
 
 CenterNeXt extends CenterNet by predicting object centers at multiple scales and dynamically matching predictions to ground-truth objects during training.
 
+## What's New
+
+### v1.0.0
+
+Initial release of the CenterNeXt object detection project built on OverDrive.
+
+- Predict object centers, box sizes, and center offsets at multiple feature levels. Match each object to at most one center across all levels using classification and GIoU costs.
+- Provide four 100-epoch COCO detection configurations for Spark, Flame, Blaze, and Inferno.
+- Use Mosaic augmentation for the first 80 epochs and disable it for the final 20. All four configurations use AdamW by default, with MuSGD available as an alternative.
+- Include a model zoo API, an installation script, and a distributed training and evaluation entry point.
+
 ## Installation
 
 Follow the [OverDrive installation guide](../../docs/en/get_started.md#installation) to install OverDrive 1.1.0 or later and build its compiled extension. From the repository root, install CenterNeXt in the same Python environment.
