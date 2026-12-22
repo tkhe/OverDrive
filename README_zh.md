@@ -117,6 +117,7 @@ python -m pip install -e . --no-build-isolation
           <li><a href="projects/ViTDet">ViTDet</a></li>
           <li><a href="projects/CenterNet">CenterNet</a></li>
           <li><a href="projects/RTMDet">RTMDet</a></li>
+          <li><a href="projects/CenterNeXt">CenterNeXt</a></li>
         </ul>
       </td>
       <td valign="top">

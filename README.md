@@ -117,6 +117,7 @@ Browse [configs/](configs) for built-in experiments and [configs/common](configs
           <li><a href="projects/ViTDet">ViTDet</a></li>
           <li><a href="projects/CenterNet">CenterNet</a></li>
           <li><a href="projects/RTMDet">RTMDet</a></li>
+          <li><a href="projects/CenterNeXt">CenterNeXt</a></li>
         </ul>
       </td>
       <td valign="top">
