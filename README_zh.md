@@ -125,6 +125,7 @@ python -m pip install -e . --no-build-isolation
           <li><a href="configs/COCO-InstanceSegmentation/mask_rcnn">Mask R-CNN</a></li>
           <li><a href="configs/COCO-InstanceSegmentation/cascade_mask_rcnn">Cascade Mask R-CNN</a></li>
           <li><a href="projects/ViTDet">ViTDet</a></li>
+          <li><a href="projects/Mask2Former">Mask2Former</a></li>
         </ul>
       </td>
       <td valign="top">
@@ -138,11 +139,13 @@ python -m pip install -e . --no-build-isolation
           <li><a href="configs/ADE20K-SemanticSegmentation/deeplabv3">DeepLab v3</a></li>
           <li><a href="configs/ADE20K-SemanticSegmentation/deeplabv3plus">DeepLab v3+</a></li>
           <li><a href="configs/ADE20K-SemanticSegmentation/upernet">UPerNet</a></li>
+          <li><a href="projects/Mask2Former">Mask2Former</a></li>
         </ul>
       </td>
       <td valign="top">
         <ul>
           <li><a href="configs/COCO-PanopticSegmentation/panoptic_fpn">PanopticFPN</a></li>
+          <li><a href="projects/Mask2Former">Mask2Former</a></li>
         </ul>
       </td>
       <td valign="top">
