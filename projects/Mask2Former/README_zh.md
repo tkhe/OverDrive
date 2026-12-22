@@ -6,6 +6,17 @@
 
 Mask2Former 将交叉注意力限制在预测掩码覆盖的区域内，用同一套模型架构完成全景分割、实例分割和语义分割。
 
+## 最新动态
+
+### v1.0.0
+
+基于 OverDrive 的 Mask2Former 项目首次发布。
+
+- 实现三种分割任务共用的多尺度可变形 Transformer 编码器和掩码注意力解码器。
+- 提供基于 ResNet-50 的三份配置，COCO 实例分割和全景分割各训练 50 个 epoch，ADE20K 语义分割训练 160,000 次迭代。
+- 三份配置均使用 AdamW 优化器。COCO 训练采用大尺度抖动增强，ADE20K 训练采用颜色抖动增强。
+- 提供模型库 API、安装脚本及分布式训练和评估入口。
+
 ## 安装
 
 按照 [OverDrive 安装指南](../../docs/zh/get_started.md#安装)安装 OverDrive 1.0.0 或更新版本并编译扩展。训练或评估 COCO 全景分割模型时，请在仓库根目录安装 OverDrive 的 `all` 可选依赖，其中包含 `panopticapi`。

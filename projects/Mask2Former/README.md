@@ -6,6 +6,17 @@ English | [简体中文](README_zh.md)
 
 Mask2Former unifies panoptic, instance, and semantic segmentation in a single architecture that restricts cross-attention to predicted mask regions.
 
+## What's New
+
+### v1.0.0
+
+Initial release of Mask2Former on OverDrive.
+
+- Implement a multi-scale deformable transformer encoder and a masked-attention decoder shared by all three segmentation tasks.
+- Provide ResNet-50 configurations for 50 epochs of COCO instance or panoptic segmentation and 160,000 iterations of ADE20K semantic segmentation.
+- Use AdamW for all three tasks, with large-scale jitter for COCO and color jitter for ADE20K.
+- Provide model zoo APIs, an installation script, and a distributed training and evaluation entry point.
+
 ## Installation
 
 Follow the [OverDrive installation guide](../../docs/en/get_started.md#installation) to install OverDrive 1.0.0 or later and build its compiled extension. For COCO panoptic segmentation, install the `all` extra from the repository root to include `panopticapi`.
