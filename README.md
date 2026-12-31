@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](docs/en/get_started.md#requirements) [![PyTorch](https://img.shields.io/badge/PyTorch-2.6%2B-orange)](docs/en/get_started.md#requirements) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-[Installation](#installation) | [Getting Started](#getting-started) | [Model Zoo](#model-zoo) | [FAQ](#faq) | [Reporting Issues](https://github.com/tkhe/OverDrive/issues)
+[Installation](#installation) | [Getting Started](#getting-started) | [Model Zoo](#model-zoo) | [What's New](#whats-new) | [FAQ](#faq) | [Reporting Issues](https://github.com/tkhe/OverDrive/issues)
 
 English | [简体中文](README_zh.md)
 
@@ -24,6 +24,10 @@ OverDrive is an open source computer vision toolbox built on PyTorch. It support
 - [Run inference in Python](docs/en/get_started.md#python-inference-api) or use the [demo](docs/en/get_started.md#image-video-and-webcam-inference) to draw boxes, masks, and keypoints on images, videos, and webcam streams.
 
 </details>
+
+## What's New
+
+- **[v1.0.0](docs/en/changelog.md#v100)** introduced 21 model architectures, distributed training, and single-teacher knowledge distillation.
 
 ## Installation
 
