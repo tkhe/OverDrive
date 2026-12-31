@@ -139,6 +139,7 @@ python -m pip install -e . --no-build-isolation
           <li><a href="configs/ADE20K-SemanticSegmentation/deeplabv3plus">DeepLab v3+</a></li>
           <li><a href="configs/ADE20K-SemanticSegmentation/upernet">UPerNet</a></li>
           <li><a href="projects/Mask2Former">Mask2Former</a></li>
+          <li><a href="projects/SegFormer">SegFormer</a></li>
         </ul>
       </td>
       <td valign="top">
