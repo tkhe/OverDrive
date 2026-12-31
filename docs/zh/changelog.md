@@ -4,7 +4,23 @@
 
 **目录**
 
+- [v1.1.0](#v110)
 - [v1.0.0](#v100)
+
+## v1.1.0
+
+### 独立项目
+
++ [DN-DETR](../../projects/DN-DETR/README_zh.md)
++ [DINO](../../projects/DINO/README_zh.md)
++ [ViTDet](../../projects/ViTDet/README_zh.md)
++ [CenterNet](../../projects/CenterNet/README_zh.md)
++ [RTMDet](../../projects/RTMDet/README_zh.md)
+
+### 模型组件
+
+- [PVTv2](../../overdrive/modeling/backbone/pvt_v2.py) 和 [MobileViT](../../overdrive/modeling/backbone/mobilevit.py) 骨干网络支持特征提取和可选的分类头。
+- [GhostPAN](../../overdrive/modeling/neck/ghost_pan.py) 通过自顶向下和自底向上两条路径融合多尺度特征。
 
 ## v1.0.0
 

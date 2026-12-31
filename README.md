@@ -14,6 +14,8 @@ English | [简体中文](README_zh.md)
 
 OverDrive is an open source computer vision toolbox built on PyTorch. It supports object detection, instance segmentation, keypoint detection, semantic segmentation, panoptic segmentation, and image classification. All six tasks share a training and evaluation entry point and a Python inference API. Start from an experiment and use LazyConfig to swap model components, change augmentations, or combine distillation losses.
 
+You can also use OverDrive as a library to build standalone projects. Each example in [projects/](projects) can be installed separately and includes its own models, configurations, and training scripts.
+
 <details open>
 <summary>Major features</summary>
 
@@ -27,7 +29,16 @@ OverDrive is an open source computer vision toolbox built on PyTorch. It support
 
 ## What's New
 
+- **[v1.1.0](docs/en/changelog.md#v110)** adds five standalone projects (DN-DETR, DINO, ViTDet, CenterNet, and RTMDet), the PVTv2 and MobileViT backbones, and the GhostPAN neck.
+
+<details>
+<summary>Previous releases</summary>
+
 - **[v1.0.0](docs/en/changelog.md#v100)** introduced 21 model architectures, distributed training, and single-teacher knowledge distillation.
+
+</details>
+
+See the [full changelog](docs/en/changelog.md) for details.
 
 ## Installation
 
