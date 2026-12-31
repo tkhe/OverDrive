@@ -1,5 +1,8 @@
 import numpy as np
 from overdrive.data.transforms import Augmentation
+from overdrive.data.transforms import NoOpTransform
+from overdrive.data.transforms import ResizeTransform
+from overdrive.data.transforms import Transform
 from overdrive.data.transforms import TransformList
 
 from .transform import BrightnessTransform
@@ -7,7 +10,7 @@ from .transform import ContrastTransform
 from .transform import HueTransform
 from .transform import SaturationTransform
 
-__all__ = ["RandomColorJitter"]
+__all__ = ["RandomColorJitter", "ResizeToMultiple"]
 
 
 class RandomColorJitter(Augmentation):
@@ -64,3 +67,30 @@ class RandomColorJitter(Augmentation):
             transforms.append(ContrastTransform(np.random.uniform(*self.contrast)))
 
         return TransformList(transforms)
+
+
+class ResizeToMultiple(Augmentation):
+    """
+    Resize each image dimension up to the nearest multiple of size_divisibility.
+
+    The image uses the requested interpolation method. Semantic labels always
+    use nearest-neighbor interpolation.
+    """
+
+    def __init__(self, size_divisibility: int = 32, interp: str = "bilinear"):
+        super().__init__()
+
+        if not isinstance(size_divisibility, int) or isinstance(size_divisibility, bool) or size_divisibility <= 0:
+            raise ValueError("size_divisibility must be a positive integer.")
+
+        self.size_divisibility = size_divisibility
+        self.interp = interp
+
+    def get_transform(self, image: np.ndarray) -> Transform:
+        h, w = image.shape[:2]
+        new_h = h + (-h) % self.size_divisibility
+        new_w = w + (-w) % self.size_divisibility
+        if (new_h, new_w) == (h, w):
+            return NoOpTransform()
+
+        return ResizeTransform(w, h, new_w, new_h, self.interp)
